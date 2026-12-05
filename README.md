@@ -16,7 +16,7 @@ The project sets up a **Star Schema** data warehouse architecture under a specia
 
 ## 🏗️ Architecture & Data Model
 
-This project follows a classic **Dimensional Modeling (Star Schema)** approach to ensure optimal query performance and intuitive reporting. 🎯
+This project follows a classic **Dimensional Modeling (Star Schema)** approach to ensure optimal query performance and intuitive reporting. 
 
 
 
